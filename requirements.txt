@@ -1,0 +1,16 @@
+yfinance
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+transformers
+flask
+flask-cors
+streamlit
+plotly
+python-dotenv
+requests
+schedule
+scipy
